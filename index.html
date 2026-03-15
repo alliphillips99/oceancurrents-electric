@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 
 <meta charset="UTF-8">
@@ -14,8 +15,8 @@
 body{
 margin:0;
 font-family:Arial, Helvetica, sans-serif;
-color:#1f2937;
 background:#f3f4f6;
+color:#1f2937;
 }
 
 .container{
@@ -139,7 +140,8 @@ margin-bottom:15px;
 }
 
 form input,
-form textarea{
+form textarea,
+form select{
 width:100%;
 padding:12px;
 margin-bottom:12px;
@@ -199,7 +201,7 @@ grid-template-columns:1fr;
 <h2>Electrical</h2>
 
 <p>
-Residential & Commercial electrical services in Northeast Florida.
+Residential & Commercial electrical services in Northeast Florida
 </p>
 
 <p>
@@ -237,30 +239,22 @@ Steven Mann • License #ER13015953
 
 <div class="card">
 <h3>New Construction</h3>
-<p>
-Complete electrical wiring and installation for new residential and commercial builds.
-</p>
+<p>Complete electrical wiring and installation for new residential and commercial builds.</p>
 </div>
 
 <div class="card">
 <h3>Remodel</h3>
-<p>
-Electrical upgrades and rewiring for renovation projects of any size.
-</p>
+<p>Electrical upgrades and rewiring for renovation projects of any size.</p>
 </div>
 
 <div class="card">
 <h3>Service & Repair</h3>
-<p>
-Troubleshooting, repairs, and maintenance to keep your electrical systems running safely.
-</p>
+<p>Troubleshooting, repairs, and maintenance to keep your electrical systems running safely.</p>
 </div>
 
 <div class="card">
 <h3>Panel Upgrades</h3>
-<p>
-Upgrade your electrical panel to handle modern power demands safely and efficiently.
-</p>
+<p>Upgrade your electrical panel to handle modern power demands safely and efficiently.</p>
 </div>
 
 </div>
@@ -270,7 +264,7 @@ Upgrade your electrical panel to handle modern power demands safely and efficien
 </section>
 
 
-<section class="section quote-section" id="quote">
+<section class="section quote-section">
 
 <div class="container">
 
@@ -323,6 +317,21 @@ oceancurrentselectric@gmail.com
 <input type="tel" name="phone" placeholder="Phone" required>
 
 <input type="email" name="email" placeholder="Email (optional)">
+
+<select name="service-type">
+<option value="">Service Type</option>
+<option>Residential</option>
+<option>Commercial</option>
+</select>
+
+<select name="service-needed">
+<option value="">Service Needed</option>
+<option>New Construction</option>
+<option>Remodel</option>
+<option>Service & Repair</option>
+<option>Panel Upgrade</option>
+<option>Other</option>
+</select>
 
 <textarea name="message" placeholder="Project details"></textarea>
 
