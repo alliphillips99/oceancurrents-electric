@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ocean Currents Electrical</title>
+  <meta name="description" content="Licensed electrical contractor serving Northeast Florida with residential and commercial electrical services, new construction, remodels, service calls, and panel upgrades." />
+  <style>
+    :root {
+      --bg: #f4f8fb;
+      --navy: #13324f;
+      --blue: #1c5f97;
+      --text: #1f2937;
+      --muted: #5f6b7a;
+      --white: #ffffff;
+      --border: #dbe4ec;
+      --shadow: 0 10px 28px rgba(19, 50, 79, 0.12);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .wrap {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: var(--white);
+      font-size: 14px;
+    }
+
+    .topbar .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    header {
+      background: linear-gradient(180deg, #0f2941 0%, #173b5c 100%);
+      color: var(--white);
+      padding-bottom: 48px;
+    }
+
+    nav {
+      padding: 20px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 15px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+      padding-top: 18px;
+    }
+
+    .eyebrow {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      color: #b9d8f2;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(36px, 5vw, 60px);
+      line-height: 1.02;
+    }
+
+    .subhead {
+      font-size: 19px;
+      color: rgba(255,255,255,0.92);
+      margin: 0 0 22px;
+      max-width: 640px;
+    }
+
+    .meta {
+      font-size: 17px;
+      color: #d8e8f5;
+      margin-bottom: 20px;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--navy);
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      box-shadow: var(--shadow);
+    }
+
+    .btn.alt {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.5);
+      box-shadow: none;
+    }
+
+    .hero-img {
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: #0e2236;
+    }
+
+    section { padding: 68px 0; }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      margin: 8px auto 0;
+      max-width: 720px;
+      font-size: 17px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(28px, 4vw, 42px);
+      color: var(--navy);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      color: var(--navy);
+      font-size: 24px;
+    }
+
+    .card p { margin: 0; color: var(--muted); }
+
+    .cta {
+      background: linear-gradient(180deg, #eef5fb 0%, #e5f0f9 100%);
+    }
+
+    .cta-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px;
+    }
+
+    .panel h3 {
+      margin: 0 0 12px;
+      font-size: 28px;
+      color: var(--navy);
+    }
+
+    .panel p {
+      margin-top: 0;
+      color: var(--muted);
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    input, textarea {
+      width: 100%;
+      border: 1px solid #c9d7e3;
+      border-radius: 12px;
+      padding: 14px;
+      font: inherit;
+      background: #fff;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+    }
+
+    button {
+      border: 0;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .info-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .info-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+
+    footer {
+      background: #0f2941;
+      color: rgba(255,255,255,0.88);
+      padding: 24px 0;
+      font-size: 14px;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .tiny {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    @media (max-width: 860px) {
+      .hero, .cards, .cta-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div>Licensed Electrical Contractor</div>
+      <div><a href="tel:9044448063">(904) 444-8063</a> · <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a></div>
+    </div>
+  </div>
+
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="nav">
+          <div class="brand">Ocean Currents Electrical</div>
+          <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#quote">Request a Free Quote</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Licensed Electrical Contractor</div>
+          <h1>Ocean Currents Electrical</h1>
+          <p class="subhead">Residential &amp; Commercial electrical services in Northeast Florida. New construction, remodels, service calls, and panel upgrades.</p>
+          <div class="meta">Steven Mann · License #ER13015953</div>
+          <div class="contact-row">
+            <a class="btn" href="tel:9044448063">Call (904) 444-8063</a>
+            <a class="btn alt" href="mailto:oceancurrentselectric@gmail.com">Email Us</a>
+          </div>
+        </div>
+        <div class="hero-img">
+          <img src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69b59657ed9954f7846cdba7/b800be056_IMG_2835.jpg" alt="Ocean Currents Electrical" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-title">
+        <h2>What We Do</h2>
+        <p>Our Services</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>New Construction</h3>
+          <p>Complete electrical wiring and installation for new residential and commercial builds.</p>
+        </div>
+        <div class="card">
+          <h3>Remodel</h3>
+          <p>Electrical upgrades and rewiring for renovation projects of any size.</p>
+        </div>
+        <div class="card">
+          <h3>Service &amp; Repair</h3>
+          <p>Troubleshooting, repairs, and maintenance to keep your electrical systems running safely.</p>
+        </div>
+        <div class="card">
+          <h3>Panel Upgrades</h3>
+          <p>Upgrade your electrical panel to handle modern power demands safely and efficiently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="quote">
+    <div class="wrap">
+      <div class="cta-box">
+        <div class="panel">
+          <h3>Get Started</h3>
+          <h3 style="font-size:22px; margin-top:0;">Request a Free Quote</h3>
+          <p>Tell us about your project and we'll get back to you promptly.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <strong>Steven Mann</strong>
+              License #ER13015953
+            </div>
+            <div class="info-item">
+              <strong>Phone</strong>
+              <a href="tel:9044448063">(904) 444-8063</a>
+            </div>
+            <div class="info-item">
+              <strong>Email</strong>
+              <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Request a Free Quote</h3>
+          <p>Form is wired to FormSubmit so it works on a plain static HTML page with no paid builder.</p>
+
+          <form action="https://formsubmit.co/oceancurrentselectric@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New quote request from Ocean Currents Electrical website" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://oceancurrentselectrical.com/thank-you.html" />
+
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" required />
+            </div>
+
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+
+            <div>
+              <label for="message">Project Details</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button class="btn" type="submit">Send Request</button>
+          </form>
+
+          <div class="tiny">Before going live: change the <code>_next</code> URL to the real domain or remove that line if you do not want a redirect page.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap footer">
+      <div>© Ocean Currents Electrical</div>
+      <div><a href="tel:9044448063">(904) 444-8063</a> · <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
