@@ -6,36 +6,34 @@
   <title>Ocean Currents Electrical</title>
   <meta
     name="description"
-    content="Licensed electrical contractor serving Northeast Florida with residential and commercial electrical services, new construction, remodels, service calls, and panel upgrades."
+    content="Ocean Currents Electrical provides residential and commercial electrical services in Northeast Florida including new construction, remodels, service calls, and panel upgrades."
   />
   <style>
     :root {
-      --bg: #f4f8fb;
-      --navy: #13324f;
-      --blue: #1c5f97;
-      --text: #1f2937;
-      --muted: #5f6b7a;
+      --bg1: #0a1846;
+      --bg2: #112a73;
+      --bg3: #0d1d57;
       --white: #ffffff;
-      --border: #dbe4ec;
-      --shadow: 0 10px 28px rgba(19, 50, 79, 0.12);
-      --radius: 18px;
-      --max: 1120px;
+      --soft-white: rgba(255, 255, 255, 0.88);
+      --muted: rgba(255, 255, 255, 0.72);
+      --gold: #f4b622;
+      --gold-text: #1a2240;
+      --outline: rgba(255, 255, 255, 0.28);
+      --card: rgba(255, 255, 255, 0.06);
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+      --max: 1200px;
     }
 
     * {
       box-sizing: border-box;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
+    html, body {
       margin: 0;
+      padding: 0;
       font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.5;
+      background: #f4f6fa;
+      color: #1f2937;
     }
 
     a {
@@ -43,232 +41,308 @@
       text-decoration: none;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
+    .hero {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(51, 95, 207, 0.18), transparent 35%),
+        linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 50%, var(--bg3) 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
     }
 
-    .wrap {
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(140deg, rgba(255,255,255,0.02), transparent 30%, transparent 70%, rgba(255,255,255,0.03));
+      pointer-events: none;
+    }
+
+    .container {
       width: min(calc(100% - 32px), var(--max));
       margin: 0 auto;
+      position: relative;
+      z-index: 1;
     }
 
     .topbar {
-      background: var(--navy);
-      color: var(--white);
+      padding: 20px 0 0;
       font-size: 14px;
+      color: var(--soft-white);
     }
 
-    .topbar .wrap {
+    .topbar-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      padding: 10px 0;
+      gap: 16px;
       flex-wrap: wrap;
-    }
-
-    header {
-      background: linear-gradient(180deg, #0f2941 0%, #173b5c 100%);
-      color: var(--white);
-      padding-bottom: 48px;
-    }
-
-    nav {
-      padding: 20px 0;
     }
 
     .nav {
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      font-size: 26px;
-      font-weight: 700;
-      letter-spacing: 0.3px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
+      gap: 36px;
+      padding: 22px 0 0;
       font-size: 15px;
+      font-weight: 600;
+      color: var(--soft-white);
     }
 
-    .hero {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 28px;
+    .nav a:hover {
+      color: var(--white);
+    }
+
+    .hero-center {
+      min-height: calc(100vh - 90px);
+      display: flex;
       align-items: center;
-      padding-top: 18px;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 0 80px;
+    }
+
+    .hero-content {
+      width: min(100%, 980px);
+      margin: 0 auto;
+    }
+
+    .logo-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 34px;
+    }
+
+    .logo-box {
+      background: #ffffff;
+      border-radius: 0;
+      padding: 10px 14px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-box img {
+      width: 132px;
+      max-width: 100%;
+      display: block;
     }
 
     .eyebrow {
-      font-size: 14px;
+      color: #f1c14b;
+      font-size: 18px;
+      letter-spacing: 5px;
       font-weight: 700;
-      letter-spacing: 1.3px;
       text-transform: uppercase;
-      color: #b9d8f2;
-      margin-bottom: 14px;
-    }
-
-    h1 {
-      margin: 0 0 16px;
-      font-size: clamp(36px, 5vw, 60px);
-      line-height: 1.02;
-    }
-
-    .subhead {
-      font-size: 19px;
-      color: rgba(255,255,255,0.92);
-      margin: 0 0 22px;
-      max-width: 640px;
-    }
-
-    .meta {
-      font-size: 17px;
-      color: #d8e8f5;
-      margin-bottom: 20px;
-    }
-
-    .contact-row {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
       margin-bottom: 24px;
     }
 
-    .btn {
-      display: inline-block;
-      background: #ffffff;
-      color: var(--navy);
-      padding: 14px 20px;
-      border-radius: 999px;
-      font-weight: 700;
-      box-shadow: var(--shadow);
-      border: 0;
-      cursor: pointer;
+    h1 {
+      margin: 0;
+      line-height: 0.95;
+      font-weight: 800;
+      font-size: clamp(54px, 10vw, 96px);
     }
 
-    .btn.alt {
-      background: transparent;
-      color: var(--white);
-      border: 2px solid rgba(255,255,255,0.5);
-      box-shadow: none;
-    }
-
-    .hero-img {
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      background: #0e2236;
-    }
-
-    section {
-      padding: 68px 0;
+    h1 .line2 {
       display: block;
-      width: 100%;
-      clear: both;
+      color: #7ea6ff;
+      font-weight: 300;
+      margin-top: 10px;
+    }
+
+    .subtext {
+      width: min(100%, 860px);
+      margin: 28px auto 20px;
+      font-size: clamp(20px, 2.2vw, 24px);
+      line-height: 1.45;
+      color: var(--soft-white);
+    }
+
+    .license {
+      font-size: 18px;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 46px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-width: 240px;
+      padding: 18px 28px;
+      border-radius: 999px;
+      font-size: 18px;
+      font-weight: 700;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+
+    .btn-phone {
+      background: var(--gold);
+      color: var(--gold-text);
+      box-shadow: 0 12px 30px rgba(244, 182, 34, 0.28);
+    }
+
+    .btn-email {
+      border: 1.5px solid rgba(255,255,255,0.28);
+      color: var(--white);
+      background: rgba(255,255,255,0.03);
+      backdrop-filter: blur(2px);
+    }
+
+    .quote-link {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--soft-white);
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+    }
+
+    .quote-link .arrow {
+      font-size: 28px;
+      line-height: 1;
+      font-weight: 300;
+    }
+
+    .section {
+      padding: 88px 0;
+    }
+
+    .services-section {
+      background: #eef1f6;
     }
 
     .section-title {
       text-align: center;
-      margin-bottom: 34px;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      margin: 0 0 10px;
+      font-size: clamp(42px, 6vw, 64px);
+      color: #14345a;
+      font-weight: 800;
     }
 
     .section-title p {
-      color: var(--muted);
-      margin: 8px auto 0;
-      max-width: 720px;
-      font-size: 17px;
-    }
-
-    h2 {
       margin: 0;
-      font-size: clamp(28px, 4vw, 42px);
-      color: var(--navy);
+      font-size: 18px;
+      color: #5e6b7a;
     }
 
     .cards {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
+      gap: 24px;
     }
 
     .card {
-      background: var(--white);
-      border-radius: var(--radius);
-      padding: 28px;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: 0 16px 36px rgba(17, 42, 115, 0.08);
+      border: 1px solid rgba(20, 52, 90, 0.06);
     }
 
     .card h3 {
       margin: 0 0 10px;
-      color: var(--navy);
-      font-size: 24px;
+      color: #14345a;
+      font-size: 28px;
     }
 
     .card p {
       margin: 0;
-      color: var(--muted);
+      color: #5b6676;
+      font-size: 17px;
+      line-height: 1.55;
     }
 
-    .cta {
-      background: linear-gradient(180deg, #eef5fb 0%, #e5f0f9 100%);
+    .quote-section {
+      background: #ffffff;
     }
 
-    .cta-box {
+    .quote-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: 24px;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
       align-items: start;
     }
 
     .panel {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 28px;
-      width: 100%;
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: 0 16px 36px rgba(17, 42, 115, 0.08);
+      border: 1px solid rgba(20, 52, 90, 0.08);
     }
 
     .panel h3 {
-      margin: 0 0 12px;
-      font-size: 28px;
-      color: var(--navy);
+      margin: 0 0 8px;
+      color: #14345a;
+      font-size: 34px;
     }
 
-    .panel p {
-      margin-top: 0;
-      color: var(--muted);
+    .panel .sub {
+      margin: 0 0 22px;
+      color: #647284;
+      font-size: 17px;
+    }
+
+    .info-block {
+      margin-bottom: 18px;
+      color: #334155;
+      font-size: 17px;
+    }
+
+    .info-block strong {
+      display: block;
+      color: #14345a;
+      margin-bottom: 4px;
     }
 
     form {
       display: grid;
-      gap: 14px;
+      gap: 16px;
     }
 
     label {
       display: block;
-      margin-bottom: 6px;
-      font-size: 14px;
       font-weight: 700;
-      color: var(--navy);
+      color: #14345a;
+      font-size: 14px;
+      margin-bottom: 6px;
     }
 
     input,
     textarea {
       width: 100%;
-      border: 1px solid #c9d7e3;
-      border-radius: 12px;
-      padding: 14px;
+      border: 1px solid #d6dce7;
+      border-radius: 14px;
+      padding: 14px 16px;
       font: inherit;
+      font-size: 16px;
       background: #fff;
     }
 
@@ -277,125 +351,153 @@
       resize: vertical;
     }
 
-    .info-list {
-      display: grid;
-      gap: 14px;
-      margin-top: 18px;
+    .submit-btn {
+      border: 0;
+      cursor: pointer;
+      background: #14345a;
+      color: #fff;
+      border-radius: 999px;
+      padding: 16px 24px;
+      font-size: 17px;
+      font-weight: 700;
     }
 
-    .info-item strong {
-      display: block;
-      margin-bottom: 4px;
-      color: var(--navy);
+    .footnote {
+      margin-top: 12px;
+      color: #6b7280;
+      font-size: 13px;
+      line-height: 1.5;
     }
 
     footer {
-      background: #0f2941;
-      color: rgba(255,255,255,0.88);
-      padding: 24px 0;
+      background: #102745;
+      color: rgba(255,255,255,0.84);
+      padding: 22px 0;
       font-size: 14px;
     }
 
-    .footer {
+    .footer-inner {
       display: flex;
       justify-content: space-between;
       gap: 16px;
       flex-wrap: wrap;
     }
 
-    .tiny {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 10px;
-    }
-
-    code {
-      background: #eef3f8;
-      padding: 2px 6px;
-      border-radius: 6px;
-    }
-
-    @media (max-width: 860px) {
-      .hero,
+    @media (max-width: 900px) {
       .cards,
-      .cta-box {
+      .quote-grid {
         grid-template-columns: 1fr;
       }
 
-      .hero {
-        padding-top: 8px;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .brand {
-        font-size: 22px;
-      }
-
-      .btn,
-      .btn.alt {
-        width: 100%;
+      .topbar-inner,
+      .nav,
+      .footer-inner {
+        justify-content: center;
         text-align: center;
       }
 
-      .card,
-      .panel {
-        padding: 22px;
+      .hero-center {
+        min-height: auto;
+        padding: 70px 0 90px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .eyebrow {
+        font-size: 14px;
+        letter-spacing: 3px;
+      }
+
+      .subtext {
+        font-size: 18px;
+      }
+
+      .license {
+        font-size: 16px;
+      }
+
+      .btn {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .logo-box img {
+        width: 112px;
+      }
+
+      .section {
+        padding: 68px 0;
+      }
+
+      .panel,
+      .card {
+        padding: 24px;
       }
     }
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="wrap">
-      <div>Licensed Electrical Contractor</div>
-      <div>
-        <a href="tel:9044448063">(904) 444-8063</a> ·
-        <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
-      </div>
-    </div>
-  </div>
-
-  <header>
-    <div class="wrap">
-      <nav>
-        <div class="nav">
-          <div class="brand">Ocean Currents Electrical</div>
-          <div class="nav-links">
-            <a href="#services">Services</a>
-            <a href="#quote">Request a Free Quote</a>
+  <section class="hero">
+    <div class="container">
+      <div class="topbar">
+        <div class="topbar-inner">
+          <div>Licensed Electrical Contractor</div>
+          <div>
+            <a href="tel:9044448063">(904) 444-8063</a>
+            &nbsp;·&nbsp;
+            <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
           </div>
         </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#quote">Request a Free Quote</a>
       </nav>
 
-      <div class="hero">
-        <div>
-          <div class="eyebrow">Licensed Electrical Contractor</div>
-          <h1>Ocean Currents Electrical</h1>
-          <p class="subhead">
-            Residential &amp; Commercial electrical services in Northeast
-            Florida. New construction, remodels, service calls, and panel
-            upgrades.
-          </p>
-          <div class="meta">Steven Mann · License #ER13015953</div>
-          <div class="contact-row">
-            <a class="btn" href="tel:9044448063">Call (904) 444-8063</a>
-            <a class="btn alt" href="mailto:oceancurrentselectric@gmail.com">Email Us</a>
+      <div class="hero-center">
+        <div class="hero-content">
+          <div class="logo-wrap">
+            <div class="logo-box">
+              <img
+                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69b59657ed9954f7846cdba7/b800be056_IMG_2835.jpg"
+                alt="Ocean Currents Electrical logo"
+              />
+            </div>
           </div>
-        </div>
 
-        <div class="hero-img">
-          <img
-            src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69b59657ed9954f7846cdba7/b800be056_IMG_2835.jpg"
-            alt="Ocean Currents Electrical"
-          />
+          <div class="eyebrow">Licensed Electrical Contractor</div>
+
+          <h1>
+            Ocean Currents
+            <span class="line2">Electrical</span>
+          </h1>
+
+          <p class="subtext">
+            Residential &amp; Commercial electrical services in Northeast Florida.
+            New construction, remodels, service calls, and panel upgrades.
+          </p>
+
+          <div class="license">
+            Steven Mann · License #ER13015953
+          </div>
+
+          <div class="cta-row">
+            <a class="btn btn-phone" href="tel:9044448063">📞 904-444-8063</a>
+            <a class="btn btn-email" href="mailto:oceancurrentselectric@gmail.com">✉ oceancurrentselectric@gmail.com</a>
+          </div>
+
+          <a class="quote-link" href="#quote">
+            <span>Request a Free Quote</span>
+            <span class="arrow">⌄</span>
+          </a>
         </div>
       </div>
     </div>
-  </header>
+  </section>
 
-  <section id="services">
-    <div class="wrap">
+  <section class="section services-section" id="services">
+    <div class="container">
       <div class="section-title">
         <h2>What We Do</h2>
         <p>Our Services</p>
@@ -413,8 +515,7 @@
         <div class="card">
           <h3>Remodel</h3>
           <p>
-            Electrical upgrades and rewiring for renovation projects of any
-            size.
+            Electrical upgrades and rewiring for renovation projects of any size.
           </p>
         </div>
 
@@ -437,45 +538,37 @@
     </div>
   </section>
 
-  <section class="cta" id="quote">
-    <div class="wrap">
-      <div class="cta-box">
+  <section class="section quote-section" id="quote">
+    <div class="container">
+      <div class="quote-grid">
         <div class="panel">
           <h3>Get Started</h3>
-          <h3 style="font-size: 22px; margin-top: 0;">Request a Free Quote</h3>
-          <p>Tell us about your project and we'll get back to you promptly.</p>
+          <p class="sub">Request a Free Quote</p>
 
-          <div class="info-list">
-            <div class="info-item">
-              <strong>Steven Mann</strong>
-              License #ER13015953
-            </div>
+          <div class="info-block">
+            <strong>Steven Mann</strong>
+            License #ER13015953
+          </div>
 
-            <div class="info-item">
-              <strong>Phone</strong>
-              <a href="tel:9044448063">(904) 444-8063</a>
-            </div>
+          <div class="info-block">
+            <strong>Phone</strong>
+            <a href="tel:9044448063">(904) 444-8063</a>
+          </div>
 
-            <div class="info-item">
-              <strong>Email</strong>
-              <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
-            </div>
+          <div class="info-block">
+            <strong>Email</strong>
+            <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
           </div>
         </div>
 
         <div class="panel">
           <h3>Request a Free Quote</h3>
-          <p>
-            This form is set up to work on a plain static HTML page with
-            FormSubmit.
+          <p class="sub">
+            Tell us about your project and we’ll get back to you promptly.
           </p>
 
           <form action="https://formsubmit.co/oceancurrentselectric@gmail.com" method="POST">
-            <input
-              type="hidden"
-              name="_subject"
-              value="New quote request from Ocean Currents Electrical website"
-            />
+            <input type="hidden" name="_subject" value="New quote request from Ocean Currents Electrical website" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
 
@@ -499,12 +592,12 @@
               <textarea id="message" name="message" required></textarea>
             </div>
 
-            <button class="btn" type="submit">Send Request</button>
+            <button class="submit-btn" type="submit">Send Request</button>
           </form>
 
-          <div class="tiny">
-            On the first form submission, FormSubmit may send a confirmation
-            email to activate the form destination.
+          <div class="footnote">
+            On the first submission, FormSubmit may send a confirmation email to
+            activate delivery.
           </div>
         </div>
       </div>
@@ -512,11 +605,14 @@
   </section>
 
   <footer>
-    <div class="wrap footer">
-      <div>© Ocean Currents Electrical</div>
-      <div>
-        <a href="tel:9044448063">(904) 444-8063</a> ·
-        <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
+    <div class="container">
+      <div class="footer-inner">
+        <div>© Ocean Currents Electrical</div>
+        <div>
+          <a href="tel:9044448063">(904) 444-8063</a>
+          &nbsp;·&nbsp;
+          <a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a>
+        </div>
       </div>
     </div>
   </footer>
