@@ -1,361 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Ocean Currents Electrical</title>
-
-<meta name="description" content="Ocean Currents Electrical provides residential and commercial electrical services in Northeast Florida including new construction, remodels, service calls, and panel upgrades.">
-
-<style>
-
-body{
-margin:0;
-font-family:Arial, Helvetica, sans-serif;
-background:#f3f4f6;
-color:#1f2937;
-}
-
-.container{
-width:90%;
-max-width:1100px;
-margin:auto;
-}
-
-.hero{
-background:linear-gradient(135deg,#0a1846,#112a73);
-color:white;
-text-align:center;
-padding:80px 20px;
-}
-
-.logo{
-width:140px;
-margin-bottom:20px;
-background:white;
-padding:10px;
-}
-
-.hero h1{
-font-size:64px;
-margin:0;
-}
-
-.hero h2{
-font-weight:300;
-color:#9db7ff;
-margin-top:10px;
-}
-
-.hero p{
-font-size:20px;
-margin-top:20px;
-}
-
-.cta-buttons{
-margin-top:35px;
-}
-
-.btn{
-padding:15px 28px;
-border-radius:30px;
-font-weight:bold;
-text-decoration:none;
-display:inline-block;
-margin:8px;
-}
-
-.phone{
-background:#f4b622;
-color:#1a2240;
-}
-
-.email{
-border:2px solid white;
-color:white;
-}
-
-.section{
-padding:70px 20px;
-}
-
-.section-title{
-text-align:center;
-margin-bottom:50px;
-}
-
-.section-title h2{
-font-size:48px;
-color:#14345a;
-margin:0;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.card{
-background:white;
-padding:30px;
-border-radius:18px;
-box-shadow:0 10px 30px rgba(0,0,0,0.08);
-}
-
-.card h3{
-margin-top:0;
-color:#14345a;
-}
-
-.quote-section{
-background:#f9fafb;
-}
-
-.quote-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:30px;
-max-width:900px;
-margin:auto;
-}
-
-.panel{
-background:white;
-padding:30px;
-border-radius:18px;
-box-shadow:0 10px 30px rgba(0,0,0,0.08);
-}
-
-.panel h3{
-margin-top:0;
-color:#14345a;
-}
-
-.info{
-margin-bottom:15px;
-}
-
-form input,
-form textarea,
-form select{
-width:100%;
-padding:12px;
-margin-bottom:12px;
-border-radius:10px;
-border:1px solid #d1d5db;
-font-size:16px;
-}
-
-form textarea{
-height:120px;
-}
-
-.submit{
-background:#14345a;
-color:white;
-border:none;
-padding:14px;
-border-radius:30px;
-font-weight:bold;
-cursor:pointer;
-}
-
-footer{
-background:#102745;
-color:white;
-padding:20px;
-text-align:center;
-margin-top:40px;
-}
-
-@media(max-width:800px){
-
-.hero h1{
-font-size:42px;
-}
-
-.quote-grid{
-grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ocean Currents Electrical | Licensed Electrician in Jacksonville, FL</title>
+  <meta name="description" content="Licensed and insured electrical contractor serving Jacksonville and Northeast Florida. Work directly with a master electrician with 30 years of experience for residential, commercial, repair, remodel, and panel projects.">
+  <meta name="theme-color" content="#07386d">
+  <meta property="og:title" content="Ocean Currents Electrical">
+  <meta property="og:description" content="Clean, code-compliant electrical work performed by a master electrician with 30 years of experience.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.jpg">
+  <link rel="icon" href="logo.jpg">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Electrician","name":"Ocean Currents Electrical LLC","image":"logo.jpg","telephone":"+1-904-444-8063","email":"oceancurrentselectric@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Jacksonville","addressRegion":"FL"},"areaServed":"Northeast Florida","founder":{"@type":"Person","name":"Steven Mann"},"description":"Licensed and insured electrical contractor providing residential and commercial electrical services in Northeast Florida.","priceRange":"$$"}
+  </script>
+  <style>
+    :root { --navy:#07386d; --navy-dark:#03284f; --blue:#1188c4; --sky:#eaf7fc; --gold:#ffc51b; --ink:#172536; --muted:#5d6976; --line:#dbe3e9; --white:#fff; --shadow:0 18px 50px rgba(2,34,67,.11); }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--white); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; line-height:1.6; }
+    a { color:inherit; } img { max-width:100%; display:block; }
+    .wrap { width:min(1120px,calc(100% - 40px)); margin-inline:auto; }
+    .skip { position:absolute; left:-999px; top:8px; z-index:20; background:white; padding:10px; }
+    .skip:focus { left:8px; }
+    .topbar { background:var(--navy-dark); color:#d9edf8; font-size:.89rem; }
+    .topbar .wrap { min-height:38px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .topbar strong { color:white; } .topbar a { text-decoration:none; } .topbar a:hover { text-decoration:underline; }
+    header { background:rgba(255,255,255,.97); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
+    nav { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { display:flex; align-items:center; gap:13px; text-decoration:none; color:var(--navy); font-weight:800; letter-spacing:-.02em; }
+    .brand img { width:66px; height:48px; object-fit:cover; object-position:50% 26%; }
+    .brand span { max-width:180px; line-height:1.05; font-size:1.04rem; }
+    .navlinks { display:flex; align-items:center; gap:25px; font-weight:650; font-size:.94rem; }
+    .navlinks a { text-decoration:none; } .navlinks a:hover { color:var(--blue); }
+    .call-mini { padding:10px 17px; border-radius:999px; color:var(--navy-dark); background:var(--gold); }
+    .hero { color:white; background:radial-gradient(circle at 80% 30%,rgba(18,150,204,.32),transparent 32%),linear-gradient(120deg,#02264b 0%,#073d74 58%,#096d9d 100%); overflow:hidden; }
+    .hero-grid { min-height:690px; display:grid; grid-template-columns:1.12fr .88fr; align-items:center; gap:72px; padding-block:76px; }
+    .eyebrow { display:inline-flex; align-items:center; gap:9px; color:#0978ae; font-size:.79rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+    .hero .eyebrow { color:#aee7ff; }
+    .eyebrow::before { content:""; width:30px; height:3px; background:var(--gold); border-radius:3px; }
+    h1 { margin:18px 0 20px; font-size:clamp(2.65rem,6vw,5.15rem); line-height:.98; letter-spacing:-.055em; max-width:800px; }
+    .hero-copy { max-width:650px; margin:0; font-size:clamp(1.06rem,1.6vw,1.3rem); color:#dfedf6; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:32px; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:52px; padding:13px 23px; border:2px solid transparent; border-radius:8px; font-weight:800; text-decoration:none; transition:transform .18s ease,background .18s ease; cursor:pointer; font:inherit; }
+    .button:hover { transform:translateY(-2px); } .button-primary { color:var(--navy-dark); background:var(--gold); }
+    .button-secondary { color:white; border-color:rgba(255,255,255,.6); background:rgba(255,255,255,.06); }
+    .hero-proof { display:flex; flex-wrap:wrap; gap:12px 24px; margin-top:29px; color:#e7f5fb; font-weight:650; font-size:.94rem; }
+    .hero-proof span::before { content:"✓"; color:var(--gold); margin-right:7px; font-weight:900; }
+    .hero-card { position:relative; padding:22px; border:1px solid rgba(255,255,255,.28); border-radius:24px; background:rgba(255,255,255,.1); box-shadow:0 25px 60px rgba(0,0,0,.2); backdrop-filter:blur(10px); }
+    .hero-card::after { content:"30"; position:absolute; right:-12px; bottom:-54px; color:rgba(255,255,255,.06); font-size:14rem; line-height:1; font-weight:900; }
+    .logo-frame { position:relative; z-index:1; border-radius:16px; background:white; padding:18px; }
+    .experience { position:relative; z-index:2; display:flex; align-items:center; gap:15px; margin-top:20px; }
+    .experience strong { font-size:2.65rem; color:var(--gold); line-height:1; } .experience span { line-height:1.2; font-weight:750; }
+    section { padding:92px 0; }
+    .section-head { max-width:730px; margin-bottom:43px; } .section-head.center { margin-inline:auto; text-align:center; }
+    .section-head.center .eyebrow { justify-content:center; }
+    h2 { margin:14px 0 15px; color:var(--navy-dark); font-size:clamp(2rem,4vw,3.25rem); line-height:1.06; letter-spacing:-.04em; }
+    .section-head p { margin:0; color:var(--muted); font-size:1.08rem; }
+    .services { background:#f7fafc; }
+    .service-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+    .service { background:white; border:1px solid var(--line); border-radius:16px; padding:28px; box-shadow:0 8px 25px rgba(5,45,81,.05); }
+    .service-num { color:var(--blue); font-weight:900; font-size:.78rem; letter-spacing:.12em; }
+    .service h3 { margin:12px 0 8px; color:var(--navy); font-size:1.35rem; } .service p { margin:0; color:var(--muted); }
+    .difference-grid { display:grid; grid-template-columns:.9fr 1.1fr; gap:72px; align-items:center; }
+    .statement { padding:45px; color:white; border-radius:22px; background:var(--navy); box-shadow:var(--shadow); }
+    .statement blockquote { margin:0; font-size:clamp(1.55rem,3vw,2.35rem); line-height:1.18; letter-spacing:-.03em; font-weight:750; }
+    .statement blockquote::before { content:"“"; display:block; height:38px; color:var(--gold); font:800 4rem/1 Georgia,serif; }
+    .statement p { margin:25px 0 0; color:#cce7f6; }
+    .reasons { display:grid; gap:23px; } .reason { display:grid; grid-template-columns:42px 1fr; gap:16px; }
+    .check { width:42px; height:42px; display:grid; place-items:center; color:var(--navy-dark); background:var(--gold); border-radius:50%; font-weight:950; }
+    .reason h3 { margin:0 0 5px; color:var(--navy-dark); font-size:1.15rem; } .reason p { margin:0; color:var(--muted); }
+    .process { background:var(--sky); } .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .step { position:relative; padding:30px; border-top:5px solid var(--blue); background:white; box-shadow:0 12px 35px rgba(3,40,79,.08); }
+    .step strong { color:var(--blue); font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; }
+    .step h3 { margin:10px 0 9px; color:var(--navy-dark); } .step p { margin:0; color:var(--muted); }
+    .quote { background:linear-gradient(180deg,#fff 0%,#f5f8fa 100%); }
+    .quote-grid { display:grid; grid-template-columns:.84fr 1.16fr; gap:42px; align-items:start; }
+    .contact-card { padding:36px; color:white; border-radius:20px; background:var(--navy-dark); box-shadow:var(--shadow); }
+    .contact-card h2 { color:white; margin-top:0; font-size:2.2rem; } .contact-card>p { color:#cde1ee; }
+    .contact-list { margin:28px 0; display:grid; gap:17px; } .contact-row { padding-top:16px; border-top:1px solid rgba(255,255,255,.18); }
+    .contact-row small { display:block; color:#9bc8df; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+    .contact-row a,.contact-row strong { color:white; font-size:1.05rem; text-decoration:none; overflow-wrap:anywhere; }
+    .form-card { padding:36px; border:1px solid var(--line); border-radius:20px; background:white; box-shadow:var(--shadow); }
+    .form-card h2 { margin-top:0; font-size:2.2rem; } .form-card>p { color:var(--muted); margin-top:-5px; }
+    .fields { display:grid; grid-template-columns:1fr 1fr; gap:15px; }
+    label { display:block; margin-bottom:6px; color:var(--navy-dark); font-weight:750; font-size:.9rem; }
+    .field.full { grid-column:1/-1; }
+    input,select,textarea { width:100%; min-height:49px; padding:12px 13px; border:1px solid #b9c5ce; border-radius:7px; background:white; color:var(--ink); font:inherit; }
+    textarea { min-height:125px; resize:vertical; } input:focus,select:focus,textarea:focus { outline:3px solid rgba(17,136,196,.19); border-color:var(--blue); }
+    .form-card .button { width:100%; margin-top:18px; border:0; background:var(--navy); color:white; }
+    .form-note { margin:10px 0 0; color:var(--muted); font-size:.82rem; text-align:center; }
+    footer { padding:34px 0 90px; color:#cce0ee; background:#021f3d; } footer .wrap { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    footer strong { color:white; } footer p { margin:2px 0; } .mobile-bar { display:none; }
+    @media (max-width:860px) { .navlinks a:not(.call-mini){display:none}.hero-grid,.difference-grid,.quote-grid{grid-template-columns:1fr}.hero-grid{min-height:auto;gap:42px;padding-block:62px}.hero-card{max-width:520px}.difference-grid{gap:42px}.steps{grid-template-columns:1fr} }
+    @media (max-width:620px) { .wrap{width:min(100% - 28px,1120px)}.topbar .wrap{justify-content:center;min-height:35px}.topbar span:last-child{display:none}header{position:static}nav{min-height:70px}.brand img{width:56px;height:41px}.brand span{font-size:.92rem}.call-mini{display:none}.hero-grid{padding-block:49px 58px}h1{font-size:3rem}.actions{display:grid}.button{width:100%}.hero-card{padding:13px;border-radius:18px}section{padding:70px 0}.service-grid,.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.statement,.contact-card,.form-card{padding:27px}footer .wrap{display:block}.mobile-bar{position:fixed;z-index:30;display:grid;grid-template-columns:1fr 1fr;left:0;right:0;bottom:0;box-shadow:0 -8px 24px rgba(0,0,0,.18)}.mobile-bar a{min-height:58px;display:grid;place-items:center;font-weight:850;text-decoration:none}.mobile-bar a:first-child{color:var(--navy-dark);background:var(--gold)}.mobile-bar a:last-child{color:white;background:var(--navy)} }
+  </style>
 </head>
-
 <body>
-
-
-<section class="hero">
-
-<div class="container">
-
-<img class="logo" src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/69b59657ed9954f7846cdba7/b800be056_IMG_2835.jpg">
-
-<h1>Ocean Currents</h1>
-<h2>Electrical</h2>
-
-<p>
-Residential & Commercial electrical services in Northeast Florida
-</p>
-
-<p>
-Steven Mann • License #ER13015953
-</p>
-
-<div class="cta-buttons">
-
-<a class="btn phone" href="tel:9044448063">
-📞 (904) 444-8063
-</a>
-
-<a class="btn email" href="mailto:oceancurrentselectric@gmail.com">
-✉ Email Us
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section class="section">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Our Services</h2>
-
-</div>
-
-<div class="cards">
-
-<div class="card">
-<h3>New Construction</h3>
-<p>Complete electrical wiring and installation for new residential and commercial builds.</p>
-</div>
-
-<div class="card">
-<h3>Remodel</h3>
-<p>Electrical upgrades and rewiring for renovation projects of any size.</p>
-</div>
-
-<div class="card">
-<h3>Service & Repair</h3>
-<p>Troubleshooting, repairs, and maintenance to keep your electrical systems running safely.</p>
-</div>
-
-<div class="card">
-<h3>Panel Upgrades</h3>
-<p>Upgrade your electrical panel to handle modern power demands safely and efficiently.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<section class="section quote-section">
-
-<div class="container">
-
-<div class="section-title">
-
-<h2>Request a Free Quote</h2>
-
-<p>
-Tell us about your project and we'll get back to you promptly.
-</p>
-
-</div>
-
-<div class="quote-grid">
-
-<div class="panel">
-
-<h3>Get Started</h3>
-
-<div class="info">
-<strong>Steven Mann</strong><br>
-License #ER13015953
-</div>
-
-<div class="info">
-<strong>Phone</strong><br>
-<a href="tel:9044448063">(904) 444-8063</a>
-</div>
-
-<div class="info">
-<strong>Email</strong><br>
-<a href="mailto:oceancurrentselectric@gmail.com">
-oceancurrentselectric@gmail.com
-</a>
-</div>
-
-</div>
-
-
-<div class="panel">
-
-<h3>Request a Quote</h3>
-
-<form action="https://formsubmit.co/oceancurrentselectric@gmail.com" method="POST">
-
-<input type="hidden" name="_captcha" value="false">
-
-<input type="text" name="name" placeholder="Name" required>
-
-<input type="tel" name="phone" placeholder="Phone" required>
-
-<input type="email" name="email" placeholder="Email (optional)">
-
-<select name="service-type">
-<option value="">Service Type</option>
-<option>Residential</option>
-<option>Commercial</option>
-</select>
-
-<select name="service-needed">
-<option value="">Service Needed</option>
-<option>New Construction</option>
-<option>Remodel</option>
-<option>Service & Repair</option>
-<option>Panel Upgrade</option>
-<option>Other</option>
-</select>
-
-<textarea name="message" placeholder="Project details"></textarea>
-
-<button class="submit" type="submit">
-Send Request
-</button>
-
-</form>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<footer>
-
-Ocean Currents Electrical • (904) 444-8063
-
-</footer>
-
-
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="topbar"><div class="wrap"><span><strong>Licensed &amp; Insured</strong> • Florida License #ER13015953</span><span>Serving Jacksonville &amp; Northeast Florida</span></div></div>
+  <header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top" aria-label="Ocean Currents Electrical home"><img src="logo.jpg" alt="Ocean Currents Electrical palm tree logo"><span>Ocean Currents Electrical</span></a><div class="navlinks"><a href="#services">Services</a><a href="#why-us">Why Ocean Currents</a><a href="#quote">Request a Quote</a><a class="call-mini" href="tel:+19044448063">Call (904) 444-8063</a></div></nav></header>
+  <main id="main">
+    <section class="hero" id="top"><div class="wrap hero-grid"><div><span class="eyebrow">Jacksonville electrical contractor</span><h1>Electrical work done right the first time.</h1><p class="hero-copy">Work directly with a licensed and insured master electrician—not an employee sent to your job site. Steven Mann brings 30 years of experience, careful workmanship, and straightforward communication to every project.</p><div class="actions"><a class="button button-primary" href="tel:+19044448063">Call (904) 444-8063</a><a class="button button-secondary" href="#quote">Request a Quote</a></div><div class="hero-proof" aria-label="Business qualifications"><span>Master electrician</span><span>Licensed &amp; insured</span><span>30 years of experience</span></div></div><div class="hero-card" aria-label="Ocean Currents Electrical logo and experience"><div class="logo-frame"><img src="logo.jpg" alt="Ocean Currents Electrical"></div><div class="experience"><strong>30</strong><span>years of electrical<br>experience</span></div></div></div></section>
+    <section class="services" id="services"><div class="wrap"><div class="section-head"><span class="eyebrow">Residential &amp; commercial</span><h2>Experienced help for the work your property needs.</h2><p>From troubleshooting one stubborn problem to wiring a custom home, every project receives the same attention to safety, detail, and finish quality.</p></div><div class="service-grid"><article class="service"><span class="service-num">01</span><h3>Custom Homes &amp; New Construction</h3><p>Thoughtful electrical planning and complete installation for custom residential builds and select commercial projects.</p></article><article class="service"><span class="service-num">02</span><h3>Remodels &amp; Renovations</h3><p>Clean, carefully planned electrical updates that support your vision while meeting current code requirements.</p></article><article class="service"><span class="service-num">03</span><h3>Service, Repair &amp; Troubleshooting</h3><p>Thorough investigation and dependable repair when something is not working—or another contractor could not find the answer.</p></article><article class="service"><span class="service-num">04</span><h3>Panel &amp; Electrical Upgrades</h3><p>Panel replacements and system improvements designed to safely support the way homes and businesses use power today.</p></article></div></div></section>
+    <section id="why-us"><div class="wrap difference-grid"><div class="statement"><blockquote>I would rather lose a job than rush it or cut corners.</blockquote><p>— Steven Mann, Owner &amp; Master Electrician</p></div><div><div class="section-head"><span class="eyebrow">The Ocean Currents difference</span><h2>Your project gets an experienced electrician—not a handoff.</h2></div><div class="reasons"><div class="reason"><span class="check">✓</span><div><h3>Owner-performed work</h3><p>You speak with and receive service from the master electrician responsible for the outcome.</p></div></div><div class="reason"><span class="check">✓</span><div><h3>No shortcuts</h3><p>Work is completed correctly, tested carefully, and brought up to applicable code—not patched for the moment.</p></div></div><div class="reason"><span class="check">✓</span><div><h3>Clear explanations</h3><p>Steven listens first, asks the questions you may not know to ask, and explains the plan before work begins.</p></div></div><div class="reason"><span class="check">✓</span><div><h3>A clean, professional finish</h3><p>Details matter—from neat, visually clean installations to respecting your home and cleaning the work area.</p></div></div></div></div></div></section>
+    <section class="process"><div class="wrap"><div class="section-head center"><span class="eyebrow">What to expect</span><h2>Straightforward from first conversation to final test.</h2></div><div class="steps"><article class="step"><strong>Step 1</strong><h3>Talk through the project</h3><p>Share what is happening or what you want to accomplish. Steven will listen, ask questions, and clarify the scope.</p></article><article class="step"><strong>Step 2</strong><h3>Understand the work</h3><p>Small jobs are explained by hourly rate plus materials; larger projects receive an itemized project estimate.</p></article><article class="step"><strong>Step 3</strong><h3>Get it done correctly</h3><p>The work is completed cleanly and efficiently, then tested to confirm everything operates as it should.</p></article></div></div></section>
+    <section class="quote" id="quote"><div class="wrap quote-grid"><aside class="contact-card"><h2>Have an electrical project in mind?</h2><p>Call, email, or send the details here. Ocean Currents Electrical works primarily with homeowners and also accepts select commercial projects.</p><div class="contact-list"><div class="contact-row"><small>Call or text</small><a href="tel:+19044448063">(904) 444-8063</a></div><div class="contact-row"><small>Email</small><a href="mailto:oceancurrentselectric@gmail.com">oceancurrentselectric@gmail.com</a></div><div class="contact-row"><small>Contractor</small><strong>Steven Mann • License #ER13015953</strong></div><div class="contact-row"><small>Service area</small><strong>Jacksonville &amp; Northeast Florida</strong></div></div></aside><div class="form-card"><h2>Request a quote</h2><p>Tell us what you need and the best way to reach you.</p><form action="https://formsubmit.co/oceancurrentselectric@gmail.com" method="post"><input type="hidden" name="_subject" value="New website quote request — Ocean Currents Electrical"><input type="hidden" name="_captcha" value="false"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><div class="fields"><div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div><div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div><div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div><div class="field"><label for="project">Project type</label><select id="project" name="project_type" required><option value="">Choose one</option><option>Service or repair</option><option>Remodel or renovation</option><option>New construction</option><option>Panel or system upgrade</option><option>Commercial project</option><option>Other</option></select></div><div class="field full"><label for="details">What can we help with?</label><textarea id="details" name="project_details" placeholder="Describe the issue or project, property location, and preferred timing." required></textarea></div></div><button class="button" type="submit">Send Quote Request</button><p class="form-note">For urgent electrical hazards, call directly. Do not use this form for emergencies.</p></form></div></div></section>
+  </main>
+  <footer><div class="wrap"><div><strong>Ocean Currents Electrical LLC</strong><p>Knowledgeable. Professional. Experienced.</p></div><p>© <span id="year"></span> Ocean Currents Electrical • License #ER13015953</p></div></footer>
+  <div class="mobile-bar" aria-label="Contact options"><a href="tel:+19044448063">Call Now</a><a href="#quote">Request a Quote</a></div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
 </body>
 </html>
